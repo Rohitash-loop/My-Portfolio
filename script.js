@@ -94,7 +94,7 @@ filterButtons.forEach((button) => {
     });
 });
 
-const roles = ["Web Developer", "Programmer", "Tech Enthusiast"];
+const roles = ["Data Analyst", "Software Developer", "Computer Science Researcher"];
 const typedRole = document.getElementById("typedRole");
 let roleIndex = 0;
 
